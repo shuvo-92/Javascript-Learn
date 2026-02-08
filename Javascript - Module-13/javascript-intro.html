@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript Introduction</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            max-width: 1400px;
+            margin: 0 auto;
+            background-color: rgb(247, 245, 241);
+        }
+
+        /*========== Global Style =================*/
+        .flex {
+            display: flex;
+        }
+
+        .btn {
+            padding: 10px 16px;
+            border: none;
+            border-radius: 100px;
+            font-size: 1rem;
+            font-weight: 300;
+            box-shadow: 1px 2px 4px rgba(96, 22, 235, 0.344);
+            background-image: linear-gradient(45deg, rgba(247, 103, 103, 0.745), rgb(227, 203, 129));
+        }
+
+        .btn:hover {
+            color: rgb(19, 26, 12);
+            background-image: #fff;
+            background-image: linear-gradient(270deg, rgb(247, 103, 103), rgb(227, 203, 129));
+        }
+
+        section {
+            max-width: 1400px;
+            margin: 100px auto;
+        }
+
+        header {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        header nav {
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 40px;
+        }
+
+        header nav h3 {
+            color: darkblue;
+        }
+
+        header nav h3:hover {
+            text-shadow: 1px 2px 30px rgb(200, 234, 64);
+        }
+
+        header nav ul {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        header nav ul li {
+            list-style-type: none;
+        }
+
+        header nav ul a {
+            color: red;
+            text-decoration: none;
+        }
+
+        header nav ul a:hover {
+            color: rgb(8, 194, 138);
+        }
+
+        /* ========  Info section ====================== */
+
+
+
+
+
+
+
+
+
+
+
+        /* ==================== Media queri =================== */
+        @media screen and (max-width:576px) {
+            header nav {
+                padding: 12px 20px;
+            }
+
+            header nav ul {
+                display: none !important;
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav class="flex">
+            <h3 class="mylogo">Learn Javascript</h3>
+            <ul class="">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Home</a></li>
+            </ul>
+            <button class="btn">Sign In</button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="info">
+            <div class="info-card">
+                <h3 class="info-heading">
+                    Javascript কি? কিভাবে, কোথায় চালাবে?
+                </h3>
+                <p>
+                    <!-- কিভাবে জাভাস্ক্রিপ্ট ডিক্লেয়ার করবে HTML ফাইলে? <br><br>
+                    *
+                    * -- জাভাস্ক্রিপ্ট ফাইল সেভ করা হয় .js ফাইল এক্সটেনশন দিয়ে। <br>
+                    *
+                    *
+
+                    <head>
+                        *
+                        <script>
+ * জাভাস্ক্রিপ্ট কোড
+                                * </script>
+                        *
+                    </head>
+                    *
+                    * -- Javascript higher level Progrmming language.
+                    * -- জাভাস্ক্রিপ্ট একটা InterPreted language. মানে এটার আলাদা কোনো কম্পাইলার লাগে না। যা ইনপুট দেয়া
+                    হয় এগুলোই সোজাসুজি চলে আসে।
+                    * -- জাভাস্ক্রিপ্ট চলে V8 ইন্জিন দিয়ে। কি সেটা জানা লাগবে না।
+                    * -- জাভাস্ক্রিপ্টের একটা অফিসিয়াল নাম আছে। যাকে বলে ECMA script.
+                    *
+                    *----------------------------------------------------------------------
+                    * == কিভাবে জাভাস্ক্রিপ্ট রান করতে হয়?
+                    * ১। Browser এর inspect অন করে console নামে একটা অপশন আছে। সেখানে সরাসরি জাভাস্ক্রিপ্ট কোড লিখে রান
+                    করা যায়।
+                    * ২। বিভিন্ন কোড এডিটর ওয়েবসাইটে গিয়ে। যেমন codpen, w3schools এগুলো।
+                    * ৩। আমাদের সেরা ভাই VScode এ। 🫶
+                    * কিভাবে vscode এ চালাবেন?
+                    * ১) টার্মিনাল ওপেন করবেন। Ctrl+J চাপলে শর্টকাটে খুলে যায় আমরা তা জানি।
+                    * ২) node file.js . এই কমান্ড দিলেই হবে/ মানে প্রথমে node, এরপর স্পেস, এরপর ফাইলের নাম।
+                    * -->
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+
+
+    </footer>
+
+</body>
+
+</html>
